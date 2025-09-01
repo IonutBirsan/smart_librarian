@@ -1,0 +1,62 @@
+{
+  "1984": {
+    "author": "George Orwell",
+    "short_summary": "A dystopian story about a totalitarian society controlled by surveillance, propaganda, and thought police. Winston Smith secretly rebels against the system in search of truth and freedom.",
+    "themes": ["dystopia", "surveillance", "freedom", "rebellion", "totalitarianism"],
+    "genre": "dystopian fiction"
+  },
+  "The Hobbit": {
+    "author": "J.R.R. Tolkien",
+    "short_summary": "Bilbo Baggins, a comfortable hobbit, is unexpectedly invited on a quest to recover dwarf treasure guarded by the dragon Smaug. He discovers courage and inner resources he never knew he had.",
+    "themes": ["adventure", "friendship", "courage", "fantasy", "personal growth"],
+    "genre": "fantasy"
+  },
+  "To Kill a Mockingbird": {
+    "author": "Harper Lee",
+    "short_summary": "A young girl, Scout Finch, narrates life in the racially divided American South, where her father, Atticus Finch, defends a Black man wrongly accused of raping a white woman.",
+    "themes": ["justice", "racism", "childhood", "morality", "empathy"],
+    "genre": "historical fiction"
+  },
+  "Pride and Prejudice": {
+    "author": "Jane Austen",
+    "short_summary": "Elizabeth Bennet navigates issues of manners, upbringing, morality, and marriage in 19th-century England, sparring with the proud Mr. Darcy in a tale of love and self-discovery.",
+    "themes": ["love", "class", "pride", "prejudice", "social norms"],
+    "genre": "romance"
+  },
+  "Moby-Dick": {
+    "author": "Herman Melville",
+    "short_summary": "Captain Ahab relentlessly pursues the great white whale, Moby Dick, driven by obsession and revenge, leading to tragic consequences for his crew.",
+    "themes": ["obsession", "revenge", "fate", "nature", "madness"],
+    "genre": "adventure fiction"
+  },
+  "Frankenstein": {
+    "author": "Mary Shelley",
+    "short_summary": "Victor Frankenstein creates a sentient creature in a scientific experiment, only to recoil from it. The rejected being seeks acceptance but turns to vengeance against its creator.",
+    "themes": ["creation", "responsibility", "isolation", "science", "ambition"],
+    "genre": "gothic fiction"
+  },
+  "The Great Gatsby": {
+    "author": "F. Scott Fitzgerald",
+    "short_summary": "Nick Carraway observes the tragic pursuit of wealth and love in 1920s America, centering on the mysterious millionaire Jay Gatsby and his longing for Daisy Buchanan.",
+    "themes": ["love", "wealth", "illusion", "American Dream", "betrayal"],
+    "genre": "modernist fiction"
+  },
+  "Brave New World": {
+    "author": "Aldous Huxley",
+    "short_summary": "In a futuristic society engineered for stability, individuality and free will are sacrificed for comfort and order. John the Savage challenges the values of this world.",
+    "themes": ["dystopia", "technology", "control", "freedom", "identity"],
+    "genre": "science fiction"
+  },
+  "Crime and Punishment": {
+    "author": "Fyodor Dostoevsky",
+    "short_summary": "Raskolnikov, a destitute ex-student in St. Petersburg, murders a pawnbroker, believing himself above morality. Guilt and conscience torment him as he struggles with redemption.",
+    "themes": ["morality", "guilt", "redemption", "poverty", "justice"],
+    "genre": "psychological fiction"
+  },
+  "The Catcher in the Rye": {
+    "author": "J.D. Salinger",
+    "short_summary": "Holden Caulfield, a disaffected teenager, wanders New York City after being expelled from prep school, expressing cynicism while longing for authenticity and innocence.",
+    "themes": ["alienation", "youth", "identity", "innocence", "rebellion"],
+    "genre": "coming-of-age fiction"
+  }
+}
